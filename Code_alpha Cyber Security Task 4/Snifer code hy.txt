@@ -1,0 +1,60 @@
+
+Code hy :
+from scapy.all import sniff, IP, TCP, UDP, ICMP, Raw
+
+print("🚀 Network Sniffer Started... (Press Ctrl+C to stop)\n")
+
+# Function to process packets
+def packet_callback(packet):
+
+    # Check if packet contains IP layer
+    if packet.haslayer(IP):
+
+        ip = packet[IP]
+
+        source_ip = ip.src
+        destination_ip = ip.dst
+
+        protocol = "OTHER"
+        source_port = "-"
+        destination_port = "-"
+
+        # Detect Protocol
+        if packet.haslayer(TCP):
+            protocol = "TCP"
+            source_port = packet[TCP].sport
+            destination_port = packet[TCP].dport
+
+        elif packet.haslayer(UDP):
+            protocol = "UDP"
+            source_port = packet[UDP].sport
+            destination_port = packet[UDP].dport
+
+        elif packet.haslayer(ICMP):
+            protocol = "ICMP"
+
+        # Packet Size
+        packet_size = len(packet)
+
+        print("\n================ PACKET CAPTURED ================")
+        print(f"Protocol            : {protocol}")
+        print(f"Source IP           : {source_ip}")
+        print(f"Destination IP      : {destination_ip}")
+        print(f"Source Port         : {source_port}")
+        print(f"Destination Port    : {destination_port}")
+        print(f"Packet Size         : {packet_size} bytes")
+
+        # Display Payload if available
+        if packet.haslayer(Raw):
+            payload = packet[Raw].load
+
+            try:
+                print(f"Payload Data        : {payload.decode(errors='ignore')[:100]}")
+            except:
+                print("Payload Data        : Unable to decode")
+
+# Start Sniffing
+sniff(prn=packet_callback, store=False)
+
+Command for Run the Code: python network_sniffer.py
+

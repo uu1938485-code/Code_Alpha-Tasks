@@ -1,0 +1,153 @@
+Step 1: Loaded the Data Set simply
+
+Step 2 Check Loaded Data Set:
+import pandas as pd
+import numpy as np
+
+print("Libraries imported successfully!")
+
+
+step 3: Separate INPUT and OUTPUT
+Code: 
+import pandas as pd
+
+df = pd.read_csv("iris.csv")
+
+# STEP 1: check data
+print(df.head())
+
+# STEP 2: split input/output
+X = df.drop('Species', axis=1)
+y = df['Species']
+
+print(X.head())  # optional check
+print(y.head())  # optional check
+# STEP 3: verify split data (ADD THIS PART)
+print("X DATA:")
+print(X.head())
+
+print("Y DATA:")
+print(y.head())
+
+Step3.1: Split data (TRAIN vs TEST)
+Code: 
+import pandas as pd
+
+df = pd.read_csv("iris.csv")
+
+# STEP 1: check data
+print(df.head())
+
+# STEP 2: split input/output
+X = df.drop('Species', axis=1)
+y = df['Species']
+
+print(X.head())  # optional check
+print(y.head())  # optional check
+# STEP 2.1: verify split data (ADD THIS PART)
+print("X DATA:")
+print(X.head())
+
+print("Y DATA:")
+print(y.head())
+# STEP 3: split data (TRAIN vs TEST)
+from sklearn.model_selection import train_test_split
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+
+print("Training data shape:", X_train.shape)
+print("Testing data shape:", X_test.shape)
+
+
+STEP 4: Train ML Model( Train a machine learning model to classify the species based on these measurements)
+Code:( yai wala code step 3.1 ky ky saat usi ky nihhy used hova hy)
+# Create model
+model = RandomForestClassifier()
+
+# Train model
+model.fit(X_train, y_train)
+
+print("Model training completed successfully!")
+
+STEP 5 (Prediction) 
+Make predictions
+Code:
+y_pred = model.predict(X_test)
+
+print("Predictions:")
+print(y_pred)
+
+
+STEP 6 (Accuracy)
+Accuracy check
+Code: 
+from sklearn.metrics import accuracy_score
+
+accuracy = accuracy_score(y_test, y_pred)
+
+print("Accuracy of model:", accuracy)
+
+
+
+Full Code:
+import pandas as pd
+
+df = pd.read_csv("iris.csv")
+
+# STEP 1: check data
+print(df.head())
+# Add this part here
+print(df.info())
+print(df.describe())
+print(df.isnull().sum())
+
+# STEP 2: split input/output
+X = df.drop('Species', axis=1)
+y = df['Species']
+
+print(X.head())  # optional check
+print(y.head())  # optional check
+# STEP 2.1: verify split data (ADD THIS PART)
+print("X DATA:")
+print(X.head())
+
+print("Y DATA:")
+print(y.head())
+# STEP 3: split data (TRAIN vs TEST)
+from sklearn.model_selection import train_test_split
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+
+print("Training data shape:", X_train.shape)
+print("Testing data shape:", X_test.shape)
+from sklearn.ensemble import RandomForestClassifier
+
+# Create model
+model = RandomForestClassifier()
+
+# Step 4 Train model
+model.fit(X_train, y_train)
+
+print("Model training completed successfully!")
+# STEP 5: Make predictions
+y_pred = model.predict(X_test)
+
+print("Predictions:")
+print(y_pred)
+
+# STEP 6: Accuracy check
+from sklearn.metrics import accuracy_score
+
+accuracy = accuracy_score(y_test, y_pred)
+
+print("Accuracy of model:", accuracy)
+
+
+
+
+
+

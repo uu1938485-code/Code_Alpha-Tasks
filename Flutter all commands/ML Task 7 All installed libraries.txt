@@ -1,0 +1,26 @@
+Command for Run python libraries:python test.py ( file name:test.py)
+import pandas as pd
+import sklearn
+import matplotlib
+import seaborn as sns
+
+print("All libraries working!")
+
+Run Dataset command: python credit_model.py
+
+Dataset Code:
+import pandas as pd
+
+df = pd.read_csv("german_credit_data.csv")
+
+# remove useless column
+df.drop("Unnamed: 0", axis=1, inplace=True)
+
+# fill missing values
+df.fillna(df.mode().iloc[0], inplace=True)
+
+# convert categorical to numeric
+df = pd.get_dummies(df)
+
+print(df.head())
+print(df.info())

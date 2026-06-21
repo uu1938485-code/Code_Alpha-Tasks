@@ -1,0 +1,7 @@
+Kit install ki hy Java SE Development Kit 26.0.1 downloads (JDK 17)
+Extension: Java Extension Pack(Extension Pack for Java)
+
+Commands for run program:
+javac StudentGradeTracker.java   → compiles code
+java StudentGradeTracker         → runs program (this is working now)
+

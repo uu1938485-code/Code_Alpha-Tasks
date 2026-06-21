@@ -1,0 +1,110 @@
+Flutter Basic Command to run this project: college Alert App 
+1) flutter doctor -v
+2) adb devices
+3) flutter devices
+
+separate hy yai
+ Always test on:
+flutter run (debug)
+AND flutter run --release
+
+4) dir
+5) flutter run 
+
+1. Option A: Run Flutter app in VS Code (BEST METHOD)
+Step 1: Open terminal in VS Code
+
+Press:
+
+Ctrl + `
+
+(tilde key below ESC)
+
+🔹 Step 2: Run app
+
+Type:
+
+flutter run
+
+2. Option B: Run Flutter app in Chrome (browser)
+command: flutter run -d chrome
+3. Option C: Run Flutter app on PC (Windows desktop app)/Windows app
+command: flutter run -d windows
+
+4. Run on phone (what you already did)
+command: flutter run
+
+Again project to mobile mai open karny ka way:
+6) cd
+7) cd C:\Users\global\Desktop\college_alert_app
+flutter run
+
+
+if project is not running than use it
+
+ Step 1: Check your current folder
+In CMD, type:
+cd
+
+Step 2: Go to your Flutter project folder
+
+If it is not showing:
+cd C:\Users\global\Desktop\college_alert_app
+
+Step 3: Verify you're in the correct folder
+
+Run: dir
+You should see files and folders like:
+
+pubspec.yaml
+android
+ios
+lib
+test
+web
+
+Step 4: Run the project
+
+Then execute:
+
+flutter run
+
+Project Run Structure in vscode
+
+Step 1: Open Command Prompt
+Type: cmd
+Step 2: Go to Your Flutter Project Folder
+VS Code mai project ko run karni command:cd C:\Users\global\Desktop\college_alert_app
+just type: flutter run or (flutter run --release) its used for low veraion for phone.
+
+You should now see something like:
+C:\Users\global\Desktop\college_alert_app>
+
+This means you are inside your Flutter project.
+
+Step 3: Open the Project in VS Code
+Type : code.
+
+Enable Developer Mode:
+command: start ms-settings:developers
+
+Firebase open link:
+https://console.firebase.google.com/ used any one
+https://console.firebase.google.com/
+
+Instead of fixing PATH, just run FlutterFire directly:
+C:\Users\global\AppData\Local\Pub\Cache\bin\flutterfire configure
+
+command for check firebase ka version: firebase --version
+15.20.0
+Format:
+title  → string  → Annual Fest
+venue  → string  → Main Ground
+date   → timestamp → 24 June 2026
+
+android/app/src/main/AndroidManifest.xml just for check 
+
+YOUR ACCESS TOKEN:
+
+ya29.c.c0AZ4bNpYZtP_ABquidAlSA9hBKRlWe3q1w2H2-d6DnGWYSsN8OFI34Zc96EcsXDxvWDFOb4buJ113jR_HMw91d46oItjFts190mPVYDa535J-lfwMOow2BhnFCzjmfgcjv3yO5GS_97Fehjdy40gOn5YMxfQNtL30dgR0mRoALupBofF95sGEGoJbzk0clRWfqKwqAoYuOcFUvo0ShTDLpxNeX5ir2ou4chzlminEy94oR3v1ufpss-M68pwLK3YDt6NpxwwYccjMSBIE9FTuF4EXK2Atsl-v2lJ_HGISAt2Kr_0GZluT6kC754hboEun8zWXnS-1YKYNb-UVt4kSoftBqNqs0OG2NMjnRXtlAYvukUFZpEPjPzYE384Kri7QrzfIblvUnaqYV_JIxX7rQ_ZRo0kJdmuboz7gB8yM5J8x7O8rxzjaW7X0I9azxguSfvOZg3I3yhntXR3vyixwIcYeY1jFp_efZ_5_vltyp3mMYhhXz_Y-nbXhzyRew9xxwmmqXa4MB1d9UunBowYVmJ23OYZMX-YZ2eFa5WZYlgrIZhRjkxBhJ3X9OM10wvt-6urY5p_9f-Q6wY271i9sireSp5akFwadWx8B-0sZux1tn7k7c3lm42i2FXun6Bgdx3hO-g_pgg73k4wO3SVi7pvblJ6idt9WmqZxV4xukiez-MW10q14fawcpyuoOrBX0VQr7RJlFByQ_24125bVqxrSWvq13dxm-i38XpX64Iyflg8eUsdx0i4u76s8a9-ccXWIWIvrg-0zUBW5hOoJb2aaUwpgWu99Qf32deZF5afv-dvUVjF33_k3x-dsafZo_W6cyng_na6psX61Zz4er5www0nQ0gywMV0vhlpVXgb4j-YIkkomjbzay5Mr9tJvn9oywml8MhWYWe4wVyl-U7l1-p4hSxl99740z6S77-tYRu1-dRlF5ab3zBw08eWv5j9SwIn6ghd1QzwZQvZ35s_Ft2sncrxca3vFcdbquvbVcUVOkxjh_nd
+
